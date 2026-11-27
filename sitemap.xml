@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nlith.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nlith.netlify.app/about/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith.netlify.app/services/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith.netlify.app/works/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith.netlify.app/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith.netlify.app/contact/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nlith.netlify.app/founder/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
